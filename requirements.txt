@@ -1,0 +1,8 @@
+flask
+flask-wtf
+python-dotenv
+sqlalchemy
+pymysql
+openai
+pypdf
+python-docx
