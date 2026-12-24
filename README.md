@@ -139,12 +139,3 @@ Create an account, sign in, enter a target role, and provide resume text or uplo
 - AI-generated feedback can be inaccurate or incomplete. Review suggestions independently; do not treat the output as a hiring decision or a guarantee of employment.
 - Use a fresh database when switching from an older schema, because automatic schema migrations are not implemented.
 
-## Credits and Learning Reference
-
-This project was built as a learning exercise following the tutorial:
-
-**Sagar Chouksey — Coding With Sagar**  
-**Tutorial:** *3 Python Projects to Add in Your Resume (Beginner to Advanced + AI)*  
-https://www.youtube.com/watch?v=MBGhJFTULBo
-
-Please retain this attribution when sharing or modifying the tutorial-based project. Add your own changes and improvements clearly if you extend the application.
